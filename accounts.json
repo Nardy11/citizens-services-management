@@ -1,0 +1,49 @@
+{
+ "note": "Staff profiles used once to create the shared staff list in Firestore. Sign-in is handled by Firebase Authentication; no passwords or hashes here.",
+ "accounts": [
+  {
+   "username": "admin",
+   "admin": true,
+   "disabled": false,
+   "perms": [
+    "requests.create",
+    "requests.view",
+    "citizen.full",
+    "requests.status",
+    "requests.follow",
+    "requests.response",
+    "requests.forward",
+    "requests.notes",
+    "requests.attach",
+    "reports.view",
+    "data.export",
+    "categories.manage",
+    "settings.manage"
+   ],
+   "name": "مدير المكتب",
+   "role": "مدير النظام"
+  },
+  {
+   "username": "dina",
+   "admin": true,
+   "disabled": false,
+   "perms": [
+    "requests.create",
+    "requests.view",
+    "citizen.full",
+    "requests.status",
+    "requests.follow",
+    "requests.response",
+    "requests.forward",
+    "requests.notes",
+    "requests.attach",
+    "reports.view",
+    "data.export",
+    "categories.manage",
+    "settings.manage"
+   ],
+   "name": "دينا حجاج",
+   "role": "سكرتيره"
+  }
+ ]
+}

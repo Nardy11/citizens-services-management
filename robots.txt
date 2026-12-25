@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nardy11.github.io/citizens-services-management/sitemap.xml
